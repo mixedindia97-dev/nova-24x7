@@ -1,0 +1,34 @@
+name: NOVA 24x7 Cloud Worker
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "50 3 * * 1-5"
+    - cron: "5 10 * * 1-5"
+    - cron: "45 14 * * 1-5"
+    - cron: "0 */4 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  run-nova:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run NOVA 24/7 Cloud Brain
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python nova_cloud_worker.py
+      - name: Save Cloud State
+        run: |
+          git config user.name "NOVA-Bot"
+          git config user.email "nova@bot.local"
+          git add cloud_state.json
+          git diff --staged --quiet || git commit -m "Update cloud_state"
+          git push
