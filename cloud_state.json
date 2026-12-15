@@ -1,6 +1,18 @@
 {
   "last_update_id": 282389117,
-  "paper_trades": [],
+  "paper_trades": [
+    {
+      "date": "2026-12-15",
+      "symbol": "AAPL",
+      "side": "SELL",
+      "entry": 332.67,
+      "stop": 333.35,
+      "target": 331.31,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.0
+    }
+  ],
   "daily_date": "2026-12-15",
-  "daily_count": 0
+  "daily_count": 1
 }
