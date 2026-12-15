@@ -11,8 +11,30 @@
       "qty": 10,
       "status": "OPEN",
       "pnl": -0.0
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "NVDA",
+      "side": "SELL",
+      "entry": 119.22,
+      "stop": 119.73,
+      "target": 118.19,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.0
+    },
+    {
+      "date": "2026-12-16",
+      "symbol": "TSLA",
+      "side": "SELL",
+      "entry": 366.18,
+      "stop": 367.22,
+      "target": 364.09,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": 0.0
     }
   ],
-  "daily_date": "2026-12-15",
-  "daily_count": 1
+  "daily_date": "2026-12-16",
+  "daily_count": 2
 }
