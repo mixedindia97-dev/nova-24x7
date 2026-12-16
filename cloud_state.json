@@ -1,5 +1,5 @@
 {
-  "last_update_id": 282389117,
+  "last_update_id": 282389118,
   "paper_trades": [
     {
       "date": "2026-12-15",
@@ -20,8 +20,8 @@
       "stop": 119.73,
       "target": 118.19,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": -0.0
+      "status": "SL_HIT",
+      "pnl": -22.3
     },
     {
       "date": "2026-12-16",
@@ -31,8 +31,8 @@
       "stop": 367.22,
       "target": 364.09,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": 0.0
+      "status": "TARGET_HIT",
+      "pnl": 37.3
     }
   ],
   "daily_date": "2026-12-16",
