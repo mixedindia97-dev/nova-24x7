@@ -42,8 +42,8 @@
       "stop": 327.34,
       "target": 325.03,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": -0.0
+      "status": "SL_HIT",
+      "pnl": -12.3
     },
     {
       "date": "2026-12-17",
@@ -53,8 +53,8 @@
       "stop": 327.34,
       "target": 325.03,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": -0.0
+      "status": "SL_HIT",
+      "pnl": -12.9
     }
   ],
   "daily_date": "2026-12-17",
