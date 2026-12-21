@@ -75,10 +75,21 @@
       "stop": 394.72,
       "target": 392.99,
       "qty": 10,
+      "status": "TARGET_HIT",
+      "pnl": 26.0
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "entry": 141.44,
+      "stop": 140.95,
+      "target": 142.42,
+      "qty": 10,
       "status": "OPEN",
-      "pnl": -0.9
+      "pnl": 0.0
     }
   ],
   "daily_date": "2026-12-22",
-  "daily_count": 1
+  "daily_count": 2
 }
