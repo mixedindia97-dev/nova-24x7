@@ -88,8 +88,30 @@
       "qty": 10,
       "status": "SL_HIT",
       "pnl": -72.25
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "entry": 341.82,
+      "stop": 341.57,
+      "target": 342.33,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": 0.1
+    },
+    {
+      "date": "2026-12-23",
+      "symbol": "TSLA",
+      "side": "BUY",
+      "entry": 391.68,
+      "stop": 390.98,
+      "target": 393.07,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.0
     }
   ],
   "daily_date": "2026-12-23",
-  "daily_count": 0
+  "daily_count": 2
 }
