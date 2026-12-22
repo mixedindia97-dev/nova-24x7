@@ -76,7 +76,7 @@
       "target": 392.99,
       "qty": 10,
       "status": "TARGET_HIT",
-      "pnl": 26.0
+      "pnl": 58.34
     },
     {
       "date": "2026-12-22",
@@ -86,8 +86,8 @@
       "stop": 140.95,
       "target": 142.42,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": 0.0
+      "status": "SL_HIT",
+      "pnl": -72.25
     }
   ],
   "daily_date": "2026-12-22",
