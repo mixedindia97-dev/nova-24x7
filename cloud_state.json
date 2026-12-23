@@ -110,8 +110,19 @@
       "qty": 10,
       "status": "OPEN",
       "pnl": -1.2
+    },
+    {
+      "date": "2026-12-24",
+      "symbol": "TSLA",
+      "side": "BUY",
+      "entry": 393.64,
+      "stop": 392.93,
+      "target": 395.07,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.3
     }
   ],
-  "daily_date": "2026-12-23",
-  "daily_count": 2
+  "daily_date": "2026-12-24",
+  "daily_count": 1
 }
