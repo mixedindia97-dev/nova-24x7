@@ -143,8 +143,19 @@
       "qty": 10,
       "status": "OPEN",
       "pnl": 0.0
+    },
+    {
+      "date": "2026-12-25",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "entry": 345.6,
+      "stop": 345.22,
+      "target": 346.37,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": 0.0
     }
   ],
   "daily_date": "2026-12-25",
-  "daily_count": 1
+  "daily_count": 2
 }
