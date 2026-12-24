@@ -120,7 +120,7 @@
       "target": 395.07,
       "qty": 10,
       "status": "TARGET_HIT",
-      "pnl": 17.9
+      "pnl": 4.3
     },
     {
       "date": "2026-12-24",
@@ -131,7 +131,7 @@
       "target": 141.75,
       "qty": 10,
       "status": "TARGET_HIT",
-      "pnl": 19.85
+      "pnl": 14.45
     }
   ],
   "daily_date": "2026-12-24",
