@@ -154,8 +154,30 @@
       "qty": 10,
       "status": "OPEN",
       "pnl": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "symbol": "AAPL",
+      "side": "BUY",
+      "entry": 345.6,
+      "stop": 345.22,
+      "target": 346.37,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": 0.0
+    },
+    {
+      "date": "2026-12-26",
+      "symbol": "BTC-USD",
+      "side": "BUY",
+      "entry": 49433.81,
+      "stop": 49376.43,
+      "target": 49548.58,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.01
     }
   ],
-  "daily_date": "2026-12-25",
+  "daily_date": "2026-12-26",
   "daily_count": 2
 }
