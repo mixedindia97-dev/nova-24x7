@@ -174,8 +174,8 @@
       "stop": 49376.43,
       "target": 49548.58,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": -80.6
+      "status": "SL_HIT",
+      "pnl": -5082.2
     }
   ],
   "daily_date": "2026-12-26",
