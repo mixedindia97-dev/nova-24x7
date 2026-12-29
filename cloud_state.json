@@ -242,8 +242,30 @@
       "qty": 10,
       "status": "SL_HIT",
       "pnl": -20.8
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "TSLA",
+      "side": "BUY",
+      "entry": 384.24,
+      "stop": 383.66,
+      "target": 385.41,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.0
+    },
+    {
+      "date": "2026-12-30",
+      "symbol": "NVDA",
+      "side": "BUY",
+      "entry": 140.11,
+      "stop": 139.87,
+      "target": 140.59,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": 0.0
     }
   ],
-  "daily_date": "2026-12-29",
+  "daily_date": "2026-12-30",
   "daily_count": 2
 }
