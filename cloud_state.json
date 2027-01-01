@@ -286,8 +286,19 @@
       "qty": 10,
       "status": "SL_HIT",
       "pnl": -25.4
+    },
+    {
+      "date": "2027-01-01",
+      "symbol": "BTC-USD",
+      "side": "SELL",
+      "entry": 49430.51,
+      "stop": 49477.61,
+      "target": 49336.32,
+      "qty": 10,
+      "status": "OPEN",
+      "pnl": -0.02
     }
   ],
   "daily_date": "2027-01-01",
-  "daily_count": 0
+  "daily_count": 1
 }
