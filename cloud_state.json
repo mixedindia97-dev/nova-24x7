@@ -295,8 +295,8 @@
       "stop": 49477.61,
       "target": 49336.32,
       "qty": 10,
-      "status": "OPEN",
-      "pnl": 116.39
+      "status": "TARGET_HIT",
+      "pnl": 3068.11
     }
   ],
   "daily_date": "2027-01-01",
